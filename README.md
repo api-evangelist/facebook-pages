@@ -95,7 +95,20 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Facebook Pages Agentic Access](https://apis.io/agentic-access/facebook-pages/facebook-pages-agentic-access/)
+- [Facebook Pages API Agentic Access](https://apis.io/agentic-access/facebook-pages/facebook-pages-agentic-access/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [GraphCollection](https://apis.io/schemas/facebook-pages/facebook-pages-graph-collection/)
+- [Page](https://apis.io/schemas/facebook-pages/facebook-pages-page/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Facebook Pages Context](https://apis.io/jsonld/facebook-pages/facebook-pages-context/)
 
 #### Collections (12)
 
@@ -114,17 +127,23 @@ Postman and Open Collection request collections.
 - [Meta Graph API - Pages Comments Subscribed Apps API](https://apis.io/collections/facebook-pages/open-facebook-pages-subscribed-apps-api/)
 - [Meta Graph API - Pages Comments Tagged API](https://apis.io/collections/facebook-pages/open-facebook-pages-tagged-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Facebook Pages API API Rules](https://apis.io/rules/facebook-pages/facebook-pages-rules/)
+
 #### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Facebook Pages Authentication](https://apis.io/security/facebook-pages/facebook-pages-authentication/)
+- [Facebook Pages API Authentication](https://apis.io/security/facebook-pages/facebook-pages-authentication/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Facebook Pages Scopes](https://apis.io/scopes/facebook-pages/facebook-pages-scopes/)
+- [Facebook Pages API Scopes](https://apis.io/scopes/facebook-pages/facebook-pages-scopes/)
 
 ## Where to find this API
 
@@ -138,18 +157,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 29.4** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 30.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 44.7 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Contract quality | 46.5 |
+| Contract governance | 13.6 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 23.7 |
+| Access clarity | 19.1 |
 
-**Agent readiness 26.2** — agent-aware
+**Agent readiness 27.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -162,7 +181,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | unknown |
+| Event Surface Described | documented (partial credit) |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -172,6 +191,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 15.7** — Horizontal (data, software, accessibility, platform)
 
